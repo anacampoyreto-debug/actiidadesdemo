@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demografía · Actividades</title>
+
+<style>
+:root{
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --ink:#1f2d3d;
+  --muted:#6b7c93;
+  --line:#dbe3ef;
+  --primary:#4f7cff;
+  --accent:#22a06b;
+  --danger:#d44f5d;
+  --shadow:0 12px 30px rgba(0,0,0,.08);
+  --radius:18px;
+}
+
+body{
+  font-family:Arial;
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+}
+
+.wrap{
+  width:92%;
+  max-width:1100px;
+  margin:auto;
+  padding:20px 0 40px;
+}
+
+h1{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.card{
+  background:var(--card);
+  padding:18px;
+  border-radius:var(--radius);
+  margin-bottom:16px;
+  box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+
+h2{
+  margin:0 0 10px;
+  font-size:18px;
+}
+
+textarea, input{
+  width:100%;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid var(--line);
+  margin-top:8px;
+}
+
+.table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:10px;
+}
+
+.table th, .table td{
+  border:1px solid var(--line);
+  padding:8px;
+  text-align:center;
+}
+
+.btn{
+  background:var(--primary);
+  color:white;
+  padding:10px 14px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  margin-top:10px;
+}
+
+.ok{color:var(--accent)}
+.bad{color:var(--danger)}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<h1>🌍 Demografía · Actividades</h1>
+
+<div class="card">
+<h2>1. Consecuencias de los movimientos migratorios</h2>
+<textarea placeholder="Escribe tu respuesta..."></textarea>
+</div>
+
+<div class="card">
+<h2>2. Define: Éxodo rural</h2>
+<textarea placeholder="Definición clara..."></textarea>
+</div>
+
+<div class="card">
+<h2>3. Clasifica los movimientos migratorios</h2>
+
+<p>A) Temporero de Cádiz a Jaén</p>
+<input placeholder="Tipo de migración">
+
+<p>B) Estudiante de Alemania a EEUU</p>
+<input placeholder="Tipo de migración">
+
+<p>C) Refugiada afgana en España</p>
+<input placeholder="Tipo de migración">
+
+<p>D) Familia peruana en Madrid</p>
+<input placeholder="Tipo de migración">
+
+</div>
+
+<div class="card">
+<h2>4. Cálculo del saldo migratorio</h2>
+
+<table class="table">
+<tr>
+<th>País</th>
+<th>Inmigrantes</th>
+<th>Emigrantes</th>
+<th>Saldo</th>
+</tr>
+<tr>
+<td>El Salvador</td>
+<td>1.685.952</td>
+<td>1.668.449</td>
+<td><input></td>
+</tr>
+<tr>
+<td>Guatemala</td>
+<td>1.372.756</td>
+<td>1.276.169</td>
+<td><input></td>
+</tr>
+<tr>
+<td>Honduras</td>
+<td>963.139</td>
+<td>1.086.390</td>
+<td><input></td>
+</tr>
+<tr>
+<td>Nicaragua</td>
+<td>1.099.670</td>
+<td>1.160.444</td>
+<td><input></td>
+</tr>
+</table>
+
+<h3>Responde:</h3>
+<textarea placeholder="A) País con más inmigrantes / menos..."></textarea>
+<textarea placeholder="B) País con más emigrantes / menos..."></textarea>
+<textarea placeholder="C) Países con saldo positivo / negativo..."></textarea>
+
+</div>
+
+<div class="card">
+<h2>5. Reflexión sobre migraciones</h2>
+
+<textarea placeholder="A) Procedencia de inmigrantes..."></textarea>
+<textarea placeholder="B) Causas de emigración..."></textarea>
+<textarea placeholder="C) Problemas en país de acogida..."></textarea>
+
+</div>
+
+</div>
+</body>
+</html>
